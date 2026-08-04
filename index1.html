@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Punjabi Gurmukhi Typing Tutor</title>
+
+    <link rel="stylesheet" href="style1.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>Punjabi Gurmukhi Typing Tutor</h1>
+
+</header>
+
+<!-- =======================
+TOP TOOLBAR
+======================== -->
+
+<section class="toolbar">
+
+    <div class="stats">
+
+        <div class="card">
+            <span class="title">Time</span>
+            <span id="timer">05:00</span>
+        </div>
+
+        <div class="card">
+            <span class="title">WPM</span>
+            <span id="wpm">0</span>
+        </div>
+
+        <div class="card">
+            <span class="title">CPM</span>
+            <span id="cpm">0</span>
+        </div>
+
+        <div class="card">
+            <span class="title">Accuracy</span>
+            <span id="accuracy">100%</span>
+        </div>
+
+        <div class="card">
+            <span class="title">Errors</span>
+            <span id="errors">0</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================
+TIMER SETTINGS
+=========================== -->
+
+<section class="timer-options">
+
+<button class="timer-btn" data-time="5">
+5 Minutes
+</button>
+
+<button class="timer-btn" data-time="10">
+10 Minutes
+</button>
+
+<button class="timer-btn" data-time="25">
+25 Minutes
+</button>
+
+<input
+id="customTime"
+type="number"
+placeholder="Custom">
+
+<button id="setCustom">
+Set
+</button>
+
+<button id="startTimer">
+Start
+</button>
+
+<button id="pauseTimer">
+Pause
+</button>
+
+<button id="resetTimer">
+Reset
+</button>
+
+</section>
+
+<!-- ========================
+COLOR PICKER
+========================= -->
+<!--
+<section class="color-picker">
+
+<h3>Typing Color</h3>
+
+<div class="colors">
+
+<button class="color yellow"></button>
+
+<button class="color white"></button>
+
+<button class="color green"></button>
+
+<button class="color blue"></button>
+
+<button class="color red"></button>
+
+<button class="color orange"></button>
+
+<button class="color pink"></button>
+
+</div>
+
+</section>
+
+-->
+
+<!-- =========================
+CUSTOM TEXT
+========================= -->
+
+<section class="text-editor">
+
+<h2>Practice Text</h2>
+
+<textarea
+id="practiceText"
+placeholder="Paste or write Punjabi text here..."></textarea>
+
+<div class="editor-buttons">
+
+<button id="loadSample">
+Load Sample
+</button>
+
+<button id="clearText">
+Clear
+</button>
+
+</div>
+
+</section>
+
+
+<!-- ==========================
+TYPING AREA
+=========================== -->
+
+<section class="typing-section">
+
+<h2>Type Here</h2>
+
+<textarea
+id="typingBox"
+placeholder="Start typing..."></textarea>
+
+</section>
+
+
+<!-- =========================
+PROGRESS
+=========================== -->
+
+<section class="progress-section">
+
+<div class="progress-bar">
+
+<div
+class="progress"
+id="progress">
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ==========================
+KEYBOARD
+========================== -->
+
+<section class="keyboard">
+
+
+<!-- ROW 1 -->
+
+<div class="row">
+
+<div class="key" data-key="`">
+<span class="punjabi">ੳ</span>
+<span class="english">`</span>
+</div>
+
+<div class="key" data-key="1">
+<span class="punjabi">੧</span>
+<span class="english">1</span>
+</div>
+
+<div class="key" data-key="2">
+<span class="punjabi">੨</span>
+<span class="english">2</span>
+</div>
+
+<div class="key" data-key="3">
+<span class="punjabi">੩</span>
+<span class="english">3</span>
+</div>
+
+<div class="key" data-key="4">
+<span class="punjabi">੪</span>
+<span class="english">4</span>
+</div>
+
+<div class="key" data-key="5">
+<span class="punjabi">੫</span>
+<span class="english">5</span>
+</div>
+
+<div class="key" data-key="6">
+<span class="punjabi">੬</span>
+<span class="english">6</span>
+</div>
+
+<div class="key" data-key="7">
+<span class="punjabi">੭</span>
+<span class="english">7</span>
+</div>
+
+<div class="key" data-key="8">
+<span class="punjabi">੮</span>
+<span class="english">8</span>
+</div>
+
+<div class="key" data-key="9">
+<span class="punjabi">੯</span>
+<span class="english">9</span>
+</div>
+
+<div class="key" data-key="0">
+<span class="punjabi">੦</span>
+<span class="english">0</span>
+</div>
+
+<div class="key wide">
+Backspace
+</div>
+
+</div>
+
+
+
+<!-- ROW 2 -->
+
+<div class="row">
+
+<div class="key" data-key="q">
+<span class="punjabi">ੌ</span>
+<span class="english">Q</span>
+</div>
+
+<div class="key" data-key="w">
+<span class="punjabi">ੈ</span>
+<span class="english">W</span>
+</div>
+
+<div class="key" data-key="e">
+<span class="punjabi">ਾ</span>
+<span class="english">E</span>
+</div>
+
+<div class="key" data-key="r">
+<span class="punjabi">ੀ</span>
+<span class="english">R</span>
+</div>
+
+<div class="key" data-key="t">
+<span class="punjabi">ੂ</span>
+<span class="english">T</span>
+</div>
+
+<div class="key" data-key="y">
+<span class="punjabi">ਬ</span>
+<span class="english">Y</span>
+</div>
+
+<div class="key" data-key="u">
+<span class="punjabi">ਹ</span>
+<span class="english">U</span>
+</div>
+
+<div class="key" data-key="i">
+<span class="punjabi">ਗ</span>
+<span class="english">I</span>
+</div>
+
+<div class="key" data-key="o">
+<span class="punjabi">ਦ</span>
+<span class="english">O</span>
+</div>
+
+<div class="key" data-key="p">
+<span class="punjabi">ਜ</span>
+<span class="english">P</span>
+</div>
+
+</div>
+
+
+
+<!-- ROW 3 -->
+
+<div class="row">
+
+<div class="key" data-key="a">
+<span class="punjabi">ੋ</span>
+<span class="english">A</span>
+</div>
+
+<div class="key" data-key="s">
+<span class="punjabi">ੇ</span>
+<span class="english">S</span>
+</div>
+
+<div class="key" data-key="d">
+<span class="punjabi">੍</span>
+<span class="english">D</span>
+</div>
+
+<div class="key" data-key="f">
+<span class="punjabi">ਿ</span>
+<span class="english">F</span>
+</div>
+
+<div class="key" data-key="g">
+<span class="punjabi">ੁ</span>
+<span class="english">G</span>
+</div>
+
+<div class="key" data-key="h">
+<span class="punjabi">ਪ</span>
+<span class="english">H</span>
+</div>
+
+<div class="key" data-key="j">
+<span class="punjabi">ਰ</span>
+<span class="english">J</span>
+</div>
+
+<div class="key" data-key="k">
+<span class="punjabi">ਕ</span>
+<span class="english">K</span>
+</div>
+
+<div class="key" data-key="l">
+<span class="punjabi">ਤ</span>
+<span class="english">L</span>
+</div>
+
+<div class="key wide">
+Enter
+</div>
+
+</div>
+
+
+
+<!-- ROW 4 -->
+
+<div class="row">
+
+<div class="key wide">
+Shift
+</div>
+
+<div class="key" data-key="z">
+<span class="punjabi">ੰ</span>
+<span class="english">Z</span>
+</div>
+
+<div class="key" data-key="x">
+<span class="punjabi">ਮ</span>
+<span class="english">X</span>
+</div>
+
+<div class="key" data-key="c">
+<span class="punjabi">ਨ</span>
+<span class="english">C</span>
+</div>
+
+<div class="key" data-key="v">
+<span class="punjabi">ਵ</span>
+<span class="english">V</span>
+</div>
+
+<div class="key" data-key="b">
+<span class="punjabi">ਲ</span>
+<span class="english">B</span>
+</div>
+
+<div class="key" data-key="n">
+<span class="punjabi">ਸ</span>
+<span class="english">N</span>
+</div>
+
+<div class="key" data-key="m">
+<span class="punjabi">,</span>
+<span class="english">M</span>
+</div>
+
+<div class="key wide">
+Shift
+</div>
+
+</div>
+
+
+
+<!-- ROW 5 -->
+
+<div class="row">
+
+<div class="key extra-wide">
+Ctrl
+</div>
+
+<div class="key">
+Alt
+</div>
+
+<div
+class="key space"
+data-key=" ">
+SPACE
+</div>
+
+<div class="key">
+Alt
+</div>
+
+<div class="key">
+Ctrl
+</div>
+
+</div>
+
+</section>
+
+
+
+
+<!-- ========================
+COLOR PICKER
+========================= -->
+
+<section class="color-picker">
+
+<h3>Typing Color</h3>
+
+<div class="colors">
+
+<button class="color yellow"></button>
+
+<button class="color white"></button>
+
+<button class="color green"></button>
+
+<button class="color blue"></button>
+
+<button class="color red"></button>
+
+<button class="color orange"></button>
+
+<button class="color pink"></button>
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+<footer>
+
+Made with ❤️ for Punjabi Typing Learners
+
+</footer>
+
+<script src="script1.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,926 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#0b0b0b;
+    color:#FFD400;
+
+    font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+    min-height:100vh;
+
+}
+
+
+/* ===========================
+HEADER
+=========================== */
+
+header{
+
+    text-align:center;
+
+    padding:30px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    border-bottom:1px solid #222;
+
+}
+
+header h1{
+
+    letter-spacing:1px;
+
+}
+
+
+/* ===========================
+MAIN CONTAINER
+=========================== */
+
+section{
+
+    width:90%;
+
+    max-width:1300px;
+
+    margin:auto;
+
+    margin-top:25px;
+
+}
+
+
+/* ===========================
+STATISTICS
+=========================== */
+
+.stats{
+
+    display:flex;
+
+    gap:20px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    background:#171717;
+
+    border:1px solid #333;
+
+    border-radius:12px;
+
+    width:130px;
+
+    padding:18px;
+
+    text-align:center;
+
+    transition:.25s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-3px);
+
+    border-color:#FFD400;
+
+    box-shadow:0 0 15px rgba(255,212,0,.3);
+
+}
+
+.card .title{
+
+    display:block;
+
+    color:#999;
+
+    font-size:14px;
+
+    margin-bottom:8px;
+
+}
+
+.card span:last-child{
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    color:#FFD400;
+
+}
+
+
+/* ===========================
+TIMER
+=========================== */
+
+.timer-options{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+.timer-btn{
+
+    background:#FFD400;
+
+    color:#111;
+
+    border:none;
+
+    padding:12px 22px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:.25s;
+
+}
+
+.timer-btn:hover{
+
+    background:#fff176;
+
+}
+
+#customTime{
+
+    width:110px;
+
+    padding:11px;
+
+    background:#111;
+
+    border:1px solid #555;
+
+    color:#FFD400;
+
+    border-radius:8px;
+
+    text-align:center;
+
+}
+
+#setCustom{
+
+    background:#FFD400;
+
+    color:black;
+
+    border:none;
+
+    padding:11px 20px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+
+/* ===========================
+COLOR PICKER
+=========================== */
+
+.color-picker{
+
+    text-align:center;
+
+}
+
+.color-picker h3{
+
+    margin-bottom:15px;
+
+}
+
+.colors{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+.color{
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    border:3px solid white;
+
+    transition:.25s;
+
+}
+
+.color:hover{
+
+    transform:scale(1.12);
+
+}
+
+.yellow{
+
+    background:#FFD400;
+
+}
+
+.white{
+
+    background:white;
+
+}
+
+.green{
+
+    background:#00ff55;
+
+}
+
+.blue{
+
+    background:#00bfff;
+
+}
+
+.red{
+
+    background:#ff4444;
+
+}
+
+.orange{
+
+    background:orange;
+
+}
+
+.pink{
+
+    background:#ff4fd6;
+
+}
+
+
+/* ===========================
+TEXT EDITOR
+=========================== */
+
+.text-editor h2{
+
+    margin-bottom:15px;
+
+}
+
+#practiceText{
+
+    width:100%;
+
+    height:180px;
+
+    resize:vertical;
+
+    background:#151515;
+
+    color:#FFD400;
+
+    border:1px solid #333;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    outline:none;
+
+}
+
+#practiceText:focus{
+
+    border-color:#FFD400;
+
+}
+
+
+/* ===========================
+EDITOR BUTTONS
+=========================== */
+
+.editor-buttons{
+
+    margin-top:18px;
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.editor-buttons button{
+
+    background:#FFD400;
+
+    color:#111;
+
+    border:none;
+
+    padding:12px 25px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+}
+
+.editor-buttons button:hover{
+
+    background:white;
+
+}
+
+
+/* ===========================
+TYPING BOX
+=========================== */
+
+.typing-section h2{
+
+    margin-bottom:15px;
+
+}
+
+#typingBox{
+
+    width:100%;
+
+    height:200px;
+
+    background:#121212;
+
+    color:#FFD400;
+
+    border:2px solid #444;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    font-size:24px;
+
+    line-height:1.8;
+
+    resize:none;
+
+    outline:none;
+
+}
+
+#typingBox:focus{
+
+    border-color:#FFD400;
+
+}
+
+
+/* ===========================
+PROGRESS BAR
+=========================== */
+
+.progress-bar{
+
+    width:100%;
+
+    height:14px;
+
+    background:#222;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+}
+
+.progress{
+
+    width:0%;
+
+    height:100%;
+
+    background:#FFD400;
+
+    transition:.2s;
+
+}
+
+
+/* ===========================
+FOOTER
+=========================== */
+
+footer{
+
+    text-align:center;
+
+    color:#777;
+
+    padding:35px;
+
+    margin-top:40px;
+
+}
+
+
+/* ===========================
+SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#FFD400;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#ffe96a;
+
+}
+
+
+/* ====================================
+   KEYBOARD
+==================================== */
+
+.keyboard{
+
+    margin-top:40px;
+
+    margin-bottom:40px;
+
+    background:#111;
+
+    border:1px solid #2b2b2b;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:
+    0 0 20px rgba(255,212,0,.08);
+
+}
+
+
+/* ====================================
+KEYBOARD ROW
+==================================== */
+
+.row{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:8px;
+
+    margin-bottom:10px;
+
+}
+
+
+/* ====================================
+KEY
+==================================== */
+
+.key{
+
+    width:62px;
+
+    height:62px;
+
+    background:#181818;
+
+    border:1px solid #333;
+
+    border-radius:10px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.15s ease;
+
+    user-select:none;
+
+}
+
+
+/* ====================================
+KEY HOVER
+==================================== */
+
+.key:hover{
+
+    border-color:#FFD400;
+
+    transform:translateY(-2px);
+
+    box-shadow:
+
+    0 0 10px rgba(255,212,0,.25);
+
+}
+
+
+/* ====================================
+KEY PRESSED
+(JavaScript adds this class)
+==================================== */
+
+.key.active{
+
+    background:#FFD400;
+
+    color:black;
+
+    border-color:#FFD400;
+
+    transform:scale(.95);
+
+    box-shadow:
+
+    0 0 25px rgba(255,212,0,.8);
+
+}
+
+
+/* ====================================
+PUNJABI LETTER
+==================================== */
+
+.punjabi{
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    color:#FFD400;
+
+}
+
+
+/* ====================================
+ENGLISH LETTER
+==================================== */
+
+.english{
+
+    font-size:12px;
+
+    margin-top:3px;
+
+    color:#9d9d9d;
+
+}
+
+
+/* ====================================
+ACTIVE KEY TEXT
+==================================== */
+
+.key.active .punjabi{
+
+    color:black;
+
+}
+
+.key.active .english{
+
+    color:#333;
+
+}
+
+
+/* ====================================
+SPECIAL KEYS
+==================================== */
+
+.wide{
+
+    width:120px;
+
+}
+
+.extra-wide{
+
+    width:140px;
+
+}
+
+.space{
+
+    width:420px;
+
+}
+
+
+/* ====================================
+SPECIAL KEY TEXT
+==================================== */
+
+.wide,
+.extra-wide,
+.space{
+
+    font-size:15px;
+
+    font-weight:bold;
+
+    color:#FFD400;
+
+}
+
+
+/* ====================================
+SPACEBAR
+==================================== */
+
+.space{
+
+    letter-spacing:2px;
+
+}
+
+
+/* ====================================
+KEY ANIMATION
+==================================== */
+
+@keyframes keyPress{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(.90);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+.key.active{
+
+    animation:keyPress .12s linear;
+
+}
+
+
+/* ====================================
+SMOOTH TRANSITIONS
+==================================== */
+
+.key,
+.card,
+button,
+textarea{
+
+    transition:
+
+    background .2s,
+
+    color .2s,
+
+    border .2s,
+
+    transform .15s,
+
+    box-shadow .2s;
+
+}
+
+
+/* ====================================
+RESPONSIVE
+==================================== */
+
+@media(max-width:1200px){
+
+    .key{
+
+        width:54px;
+        height:54px;
+
+    }
+
+    .space{
+
+        width:320px;
+
+    }
+
+}
+
+
+@media(max-width:900px){
+
+    .keyboard{
+
+        overflow-x:auto;
+
+    }
+
+    .row{
+
+        width:max-content;
+
+    }
+
+}
+
+
+@media(max-width:700px){
+
+    .stats{
+
+        gap:10px;
+
+    }
+
+    .card{
+
+        width:110px;
+
+    }
+
+    .key{
+
+        width:46px;
+
+        height:46px;
+
+    }
+
+    .wide{
+
+        width:90px;
+
+    }
+
+    .extra-wide{
+
+        width:100px;
+
+    }
+
+    .space{
+
+        width:220px;
+
+    }
+
+    .punjabi{
+
+        font-size:18px;
+
+    }
+
+    .english{
+
+        font-size:10px;
+
+    }
+
+}
+
+
+@media(max-width:500px){
+
+    header h1{
+
+        font-size:24px;
+
+    }
+
+    .card{
+
+        width:95px;
+
+        padding:12px;
+
+    }
+
+    #practiceText,
+    #typingBox{
+
+        font-size:18px;
+
+    }
+
+}
+
+#startTimer,
+#pauseTimer,
+#resetTimer{
+
+background:#FFD400;
+
+color:#111;
+
+padding:12px 20px;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+font-weight:bold;
+
+}
+
+#startTimer:hover,
+#pauseTimer:hover,
+#resetTimer:hover{
+
+background:white;
+
+}
+
+
